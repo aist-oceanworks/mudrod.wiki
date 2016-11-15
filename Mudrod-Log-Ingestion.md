@@ -43,3 +43,8 @@ usage: MudrodEngine: 'logDir' argument is mandatory. User must also
                                                          web log Mudrod
                                                          workflow
 ```
+A correct submission therefore looks as follows
+```
+$ spark-submit --class esiptestbed.mudrod.main.MudrodEngine $MUDROD_HOME/core/target/mudrod-core-uber-0.0.1-SNAPSHOT.jar -f -logDir /path/to/log/directory/
+```
+Once the application (MudrodEngine) and resources (logDir parameter) are both packaged and submitted to the spark cluster, you can consult the mudrod.log file which is generated. This provides all application logging. Additionally, you can also consult your Spark dashboard which may be located at http://localhost:8080/.
