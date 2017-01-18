@@ -36,21 +36,21 @@ If your terminal look like the following picture instead,![image alt text](image
 
 Please make sure you log into the docker again using the following command and replace "demo" with the container name you specified. 
 
-$ docker attach **_demo_** 
+    $ docker attach **_demo_** 
 
 If system tells you that "You cannot attach to a stopped container, start it first", please run following commands first and attach it again.
 
-$ docker start **_demo_** 
+    $ docker start **_demo_** 
 
-$ docker attach **_demo_** 
+    $ docker attach **_demo_** 
 
 After logging into docker container, prepare MUDROD environment using the following commands.
 
-$ cd /usr/local
+    $ cd /usr/local
 
-$ ./run_mudrod_env.sh
+    $ ./run_mudrod_env.sh
 
-$ cd mudrod
+    $ cd mudrod
 
 ## System workflow and functionalities
 
@@ -72,7 +72,7 @@ The Web log ingesting function is used to import web logs into Elasticsearch.
 
 As explained in step 1, you have to use testing data 1 for this step. To import the web logs from your local machine, please execute the following command line,
 
-$ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_1_3dayLog+Meta+Onto* -l
+    $ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_1_3dayLog+Meta+Onto* -l
 
 For three days of web log, this process would take about 10mins. Your logs are successfully imported when you see the message below (Figure 2).
 
@@ -90,7 +90,7 @@ Session reconstruction is used to reconstruct session structure from raw web log
 
 To reconstruct session from the imported web logs, please execute the following command line, 
 
-$ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_1_3dayLog+Meta+Onto* -s
+    $ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_1_3dayLog+Meta+Onto* -s
 
 The execution time is about 5mins. The session reconstruction is successfully executed when you see the message below (Figure 3).
 
@@ -102,7 +102,7 @@ Figure 3. Result of session reconstruction
 
 Step 3.2 to 3.6 are not required for step 4 and the steps after, only if you are interested in looking at the session structure. 
 
-The session structure visualization module is based on a open source software called [Kibana](https://www.elastic.co/products/kibana). First, please go to this link:  [http://](http://hostip:8080/mudrod-service)**_[YourPublicI_**P](http://hostip:8080/mudrod-service). The first time you visit this page, the system will let you configure an index pattern (Figure 4). Please input the index name in the "index name or pattern" field, such as "mudrod", and then choose the “End_time” from Time-field name dropdown box. 
+The session structure visualization module is based on a open source software called [Kibana](https://www.elastic.co/products/kibana). First, please go to this link:  [http://**_YourPublicIP_**:8080/mudrod-service](http://hostip:8080/mudrod-service). The first time you visit this page, the system will let you configure an index pattern (Figure 4). Please input the index name in the "index name or pattern" field, such as "mudrod", and then choose the “End_time” from Time-field name dropdown box. 
 
 ![image alt text](image_5.png)
 
@@ -162,7 +162,7 @@ Because 3 days of logs are not long enough to generate good vocabulary semantic 
 
 To calculate similarity based on processed web logs, please execute the following command line,
 
-$ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_2_ProcessedLog+Meta+Onto* -p
+    $ ./core/target/appassembler/bin/mudrod -logDir */data/mudrod_test_data/Testing_Data_2_ProcessedLog+Meta+Onto* -p
 
 This process is going to take about 5~10mins. The similarity is successfully calculated when you see the message below (Figure 11).
 
@@ -174,15 +174,15 @@ Figure 11. Result of  vocabulary semantic relationship extraction
 
 To run MUDROD web service, please execute the following command line
 
-$ cd /usr/local/mudrod/service
+    $ cd /usr/local/mudrod/service
 
-$ export MAVEN_OPTS="-Xmx1024m -Xms1024m" && mvn jetty:run
+    $ export MAVEN_OPTS="-Xmx1024m -Xms1024m" && mvn jetty:run
 
 ![image alt text](image_13.png)
 
 Figure 12. Result of  starting MUDROD web service
 
-After you see the message above (Figure 12), you will now be able to access the MUDROD Web Application at [http://](http://hostip:8080/mudrod-service)**_[YourPublicI_**P](http://hostip:8080/mudrod-service)[:8080/mudrod-service](http://hostip:8080/mudrod-service) (Figure 13). 
+After you see the message above (Figure 12), you will now be able to access the MUDROD Web Application at [http://**_YourPublicIP_**:8080/mudrod-service](http://hostip:8080/mudrod-service) (Figure 13). 
 
 ![image alt text](image_14.png)
 
