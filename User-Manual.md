@@ -26,7 +26,7 @@ MUDROD (Mining and Utilizing Dataset Relevancy from Oceanographic Datasets to Im
 
 5. recommendation 
 
-This tutorial will require MUDROD to already be deployed through Docker Container. Please refer to [Accessing MUDROD through ](http://drive.google.com/open?id=1X4qc1_f2soqnRkWeOxEJybtph7l4wqhILEKwTM9LSG4)[Docker](http://drive.google.com/open?id=1X4qc1_f2soqnRkWeOxEJybtph7l4wqhILEKwTM9LSG4)[ Container](http://drive.google.com/open?id=1X4qc1_f2soqnRkWeOxEJybtph7l4wqhILEKwTM9LSG4) for further information. 
+This tutorial will require MUDROD to already be deployed through Docker Container. Please refer to [Accessing MUDROD through Docker Container](http://drive.google.com/open?id=1X4qc1_f2soqnRkWeOxEJybtph7l4wqhILEKwTM9LSG4) for further information. 
 
 Before you get started, please make sure you are inside MUDROD docker container, which means your terminal will look like the picture below.
 
