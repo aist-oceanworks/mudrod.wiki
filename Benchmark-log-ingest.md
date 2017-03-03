@@ -1,6 +1,6 @@
 Log mining in MUDROD includes 4 preprocessing steps, which are log ingest, user identification, crawler detection and session identification. The whole process is compute-intensive and time-consuming
 
-Take 201401 PODAAC logs for example, the size is 3.52GB and it has 67,27,710 ( ~7 million) lines in total. It took **more than one hours (3873s)** to finish the whole process one virtual machine (8 CPU cores, 16GB RAM). 
+Take 201401 PODAAC logs for example, the size is 3.52GB and it has 67,27,710 ( ~7 million) lines in total. It took **more than one hour (3873s)** to finish the whole process one virtual machine (8 CPU cores, 16GB RAM). 
 
 To speed up log mining process, we leveraged cloud computing and a Hadoop-Elasticsearch based framework to improve the log mining performance.
 
