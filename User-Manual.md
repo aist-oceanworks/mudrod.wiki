@@ -176,7 +176,7 @@ To run MUDROD web service, please execute the following command line
 
     $ cd /usr/local/mudrod/service
 
-    $ export MAVEN_OPTS="-Xmx1024m -Xms1024m" && mvn jetty:run
+    $ export MAVEN_OPTS="-Xmx1024m -Xms1024m" && mvn tomcat7:run
 
 ![image alt text](image_13.png)
 
