@@ -52,7 +52,7 @@ $ core/target/appassembler/bin/mudrod-engine -f -logDir /path/to/log/directory/
 
 # Sample Data Ingestion
 
-There is a set of testing data available [for download](https://drive.google.com/file/d/0B5cX6Zn-YwkxZUNjSkRIZDROVFk/view) that can be used to ingest some sample data to a locally running instance of mudrod. There are two sample data sets available
+There is a set of testing data available for download that can be used to ingest some sample data to a locally running instance of mudrod. There are two sample data sets available.
 
 ## Sample Data 1
 
