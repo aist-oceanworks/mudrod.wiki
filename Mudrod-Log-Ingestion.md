@@ -5,7 +5,8 @@ Mudrod log ingestion is a parallel process which is optimized to run on a distri
 
 # Executing Log Ingestion
 
-The primary mechanism for executing a log ingestion workflow is via the [Spark submit](http://spark.apache.org/docs/latest/submitting-applications.html#launching-applications-with-spark-submit) utility tool. If one were to execute the log ingestion task incorrect, Mudrod will print the following help for you.
+The primary mechanism for executing a log ingestion workflow is via the mudrod-engine utility tool. This tool is available in `core/target/appassembler/bin` after completing the installation instructions. If one were to execute the log ingestion task incorrectly, Mudrod will print the following help for you.
+
 ```
 usage: MudrodEngine: 'logDir' argument is mandatory. User must also
        provide an ingest method. [-a] [-esHost <host_name>] [-esPort
@@ -43,8 +44,28 @@ usage: MudrodEngine: 'logDir' argument is mandatory. User must also
                                                          web log Mudrod
                                                          workflow
 ```
+
 A correct submission therefore looks as follows
 ```
-$ spark-submit --class esiptestbed.mudrod.main.MudrodEngine $MUDROD_HOME/core/target/mudrod-core-uber-0.0.1-SNAPSHOT.jar -f -logDir /path/to/log/directory/
+$ core/target/appassembler/bin/mudrod-engine -f -logDir /path/to/log/directory/
 ```
-Once the application (MudrodEngine) and resources (logDir parameter) are both packaged and submitted to the spark cluster, you can consult the mudrod.log file which is generated. This provides all application logging. Additionally, you can also consult your Spark dashboard which may be located at http://localhost:8080/.
+
+# Sample Data Ingestion
+
+There is a set of testing data available [for download](https://drive.google.com/file/d/0B5cX6Zn-YwkxZUNjSkRIZDROVFk/view) that can be used to ingest some sample data to a locally running instance of mudrod. There are two sample data sets available
+
+## Sample Data 1
+
+`Testing_Data_1_3dayLog+Meta+Onto` is made for testing log ingestion function. Run it with the "-l" option. To use this Sample Data:
+
+1. Download [Testing_Data_1_3dayLog+Meta+Onto.zip](Testing_Data_1_3dayLog+Meta+Onto.zip)
+2. Unzip to `/path/to/Testing_Data_1_3dayLog+Meta+Onto`
+3. Run `core/target/appassembler/bin/mudrod-engine -l -logDir/path/to/Testing_Data_1_3dayLog+Meta+Onto`
+
+## Sample Data 2
+
+`Testing_Data_2_ProcessedLog.Meta.Onto` is made for testing the data mining functions including web services. Run it with the "-p" option. To use this Sample Data:
+
+1. Download [Testing_Data_2_ProcessedLog.Meta.Onto.zip](Testing_Data_2_ProcessedLog.Meta.Onto.zip)
+2. Unzip to `/path/to/Testing_Data_2_ProcessedLog.Meta.Onto`
+3. Run `core/target/appassembler/bin/mudrod-engine -p -logDir/path/to/Testing_Data_2_ProcessedLog.Meta.Onto`
