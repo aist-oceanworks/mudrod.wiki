@@ -3,7 +3,7 @@
 # How to work with us on Github
 The following is a recommended Mudrod Github workflow for collaborative software development:
 
-##Creating a Pull Request
+## Creating a Pull Request
  1. create a local copy of the Mudrod repo ```git clone https://github.com/mudrod/mudrod.git```
  2. configure remotes on local - specify the Mudrod repo remote as 'upstream': ```git remote add upstream https://github.com/mudrod/mudrod.git```
  3. fetch the branches and their respective commits from the upstream repository: ```git fetch upstream```
