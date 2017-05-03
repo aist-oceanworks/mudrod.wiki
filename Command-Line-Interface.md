@@ -7,6 +7,6 @@ As MUDROD needs at least two types of data (i.e., web logs and metadata) to work
 + Processing command `-dataDir pathToData -p`. It assumes the DataDir contains all of the processed/intermediate results. This is only for the developers. Sometimes we only want to set up a local environment.
 
 ## Workflow
-+ **for brand new tngestion tasks**: Just run `-dataDir pathToData -f`. Make sure you have logs in place as MUDROD doesn't support automatic log downloading right now.
++ **for brand new ingestion tasks**: Just run `-dataDir pathToData -f`. Make sure you have logs in place as MUDROD doesn't support automatic log downloading right now.
 + **for incremental/update ingestion tasks**: Run `-dataDir pathToData -l` if you want to ingest new web logs, or run `-dataDir pathToData -m` if you want to update the metadata.
 + **developers**: Run `-dataDir pathToData -p` to quickly set up a system environment.
